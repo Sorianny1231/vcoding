@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadoras Financieras</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Calculadoras Financieras</h1>
+      <nav class="tabs" role="tablist">
+        <button class="tab active" data-tab="loan">Préstamo de Consumo</button>
+        <button class="tab" data-tab="mortgage">Préstamo Hipotecario</button>
+        <button class="tab" data-tab="investment">Inversión</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <section id="loan" class="tab-panel active" role="tabpanel">
+        <!-- Contenido de calculadora de préstamos de consumo -->
+      </section>
+
+      <section id="mortgage" class="tab-panel" role="tabpanel">
+        <!-- Contenido de calculadora hipotecaria -->
+      </section>
+
+      <section id="investment" class="tab-panel" role="tabpanel">
+        <!-- Contenido de calculadora de inversiones -->
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>Diseñado para una experiencia financiera clara y moderna.</span>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
